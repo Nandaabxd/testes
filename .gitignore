@@ -1,0 +1,11 @@
+# Ignore environment file with secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Output directory
+output/
